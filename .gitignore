@@ -1,0 +1,27 @@
+# Build artifacts
+build/
+out/
+cmake-build-*/
+.cache/
+
+# IDE & Editor
+.vscode/
+.idea/
+*.user
+*.autosave
+
+# Conan
+CMakeUserPresets.json
+conanbuild*.sh
+conanrun*.sh
+conaninfo.txt
+conan.lock
+deactivate_*.sh
+
+# Compiled binaries
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.exe
